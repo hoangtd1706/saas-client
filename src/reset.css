@@ -1,0 +1,157 @@
+/* =======================================
+   GLOBAL RESET CSS — Full HTML Reset
+   ======================================= */
+
+/* Reset cơ bản cho mọi phần tử */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    border: 0;
+    outline: 0;
+    background: none;
+    font: inherit;
+    vertical-align: baseline;
+}
+
+/* Đặt lại layout cơ bản */
+html,
+body {
+    width: 100%;
+    height: 100%;
+    line-height: 1;
+    font-family: sans-serif;
+    text-size-adjust: 100%;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Đặt lại media element */
+img,
+picture,
+video,
+canvas,
+svg {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Reset danh sách */
+ul,
+ol {
+    list-style: none;
+}
+
+/* Reset link */
+a {
+    color: inherit;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* Reset form element */
+button,
+input,
+textarea,
+select {
+    font: inherit;
+    color: inherit;
+    background: none;
+    border: none;
+    outline: none;
+    appearance: none;
+}
+
+button {
+    cursor: pointer;
+}
+
+/* Reset bảng */
+table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+/* Reset heading và text */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-size: inherit;
+    font-weight: inherit;
+}
+
+/* Reset quote, code, pre,... */
+blockquote,
+q {
+    quotes: none;
+}
+
+blockquote::before,
+blockquote::after,
+q::before,
+q::after {
+    content: "";
+}
+
+code,
+pre {
+    font-family: monospace, monospace;
+    font-size: 1em;
+}
+
+/* Reset figure và caption */
+figure {
+    margin: 0;
+}
+
+figcaption {
+    display: block;
+}
+
+/* Reset fieldset và legend */
+fieldset {
+    border: none;
+    margin: 0;
+    padding: 0;
+}
+
+legend {
+    display: none;
+}
+
+/* Reset iframe */
+iframe {
+    border: 0;
+}
+
+/* Reset details và summary */
+details {
+    display: block;
+}
+
+summary {
+    display: list-item;
+    cursor: pointer;
+}
+
+/* Reset strong và em */
+strong {
+    font-weight: bold;
+}
+
+em {
+    font-style: italic;
+}
+
+/* Đặt lại default box model */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
